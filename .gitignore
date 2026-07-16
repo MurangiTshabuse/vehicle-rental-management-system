@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+build-*/
+*.o
+*.obj
+*.exe
+CMakeFiles/
+CMakeCache.txt
+
+# Qt Creator user-specific files
+*.user
+.qtcreator/
+
+# Program-generated data (created on first run)
+vehicles.txt
+
+# OS files
+.DS_Store
